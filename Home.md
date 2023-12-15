@@ -1,5 +1,7 @@
-## High level description:
+## High level problem description:
+Build a game in which you dodge obstacles on the Seven Segment Displays using the switches on a DE2-115 board.
 ## Relevant background info:
+Originaly I wanted to build a game similar to JOSH-jump
 ## Design Description:
 ## Results:
 The only results I had were the Winning and losing screen the player gets after winning or losing.
