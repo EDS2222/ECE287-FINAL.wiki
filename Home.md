@@ -13,9 +13,9 @@ The only results I had were the Winning and losing screen the player gets after 
 ![IMG-3054](https://github.com/EDS2222/ECE287-FINAL/assets/153885011/aad12deb-9f77-4fb5-8840-a55e14caa429)
 ## Video demonstration:
 * [click here](https://www.youtube.com/shorts/ZpTXdf6KGDs) This video shows the proper timing and inputs to get the "win" screen using SW[1].
-* [click here](https://www.youtube.com/shorts/oOQ43PqzJxE) This video shows 4 losing situation. The first being at Hex6, second at Hex2, third at Hex5, and finally Hex0.
+* [click here](https://www.youtube.com/shorts/oOQ43PqzJxE) This video shows 4 losing situations. The first being at Hex6, second at Hex2, third at Hex5, and finally Hex0.
 * [click here](https://www.youtube.com/shorts/fKc9mp5G39A) This video shows the reset capability working using SW[17]. 
 ## Citations:
 I only really copied 2 things first being how to set up a FSM from Dr. Jamieson himself in the the canva page and I used chat GPT to help me understand how to correctly build a clock. Everything else was all me. 
 ## Summary:
-In conclusion I built a Seven Segment Display Obstacle course that uses a FSM. 
+In conclusion I built a Seven Segment Display Obstacle course that uses a FSM to iterate between each state.. 
