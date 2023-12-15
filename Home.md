@@ -1,7 +1,7 @@
 ## High level problem description:
 Build a game in which you dodge obstacles on the Seven Segment Displays using the switches on a DE2-115 board.
 ## Relevant background info:
-Originally I wanted to build a game similar to JOSH-jump [click here](https://github.com/HuIsJason/J.O.S.H.-Jump/blob/master/josh_jump.v) but instead of one person just trying to make it to the end I would have two people, one being the chaser and the other the runner. After roughly 20 hours of trying to get the VGA to work I decided to switch to a similar concept. Instead of VGA I just used the Seven Segment Displays because they are easier to work with. This decision paid off because I made a simple yet challenging game that is JOSH-Jump in Hex. (I would say this project took roughly 30 hours to complete including the VGA trouble)
+Originally I wanted to build a game similar to JOSH-jump [click here](https://github.com/HuIsJason/J.O.S.H.-Jump/blob/master/josh_jump.v) but instead of one person just trying to make it to the end I would have two people, one being the chaser and the other the runner. After roughly 20 hours of trying to get the VGA to work I decided to switch to a similar concept. Instead of VGA I just used the Seven Segment Displays because they are easier to work with. This decision paid off because I made a simple yet challenging game that is JOSH-Jump in Hex. 
 ## Design Description(Drawn):
 To achieve this design I made the Verilog implementation of this Finite State Machine:
 ![IMG-3052](https://github.com/EDS2222/ECE287-FINAL/assets/153885011/8cddb37a-b4e4-4d1c-b983-2e0164a44449)
@@ -18,4 +18,4 @@ The only results I had were the Winning and losing screen the player gets after 
 ## Citations:
 I only really copied 2 things first being how to set up a FSM from Dr. Jamieson himself in the the canva page and I used chat GPT to help me understand how to correctly build a clock. Everything else was all me. 
 ## Summary:
-In conclusion I built a Seven Segment Display Obstacle course that uses a FSM to iterate between each state.. 
+In conclusion I built a Seven Segment Display Obstacle course that uses a FSM to iterate between each state.(I would say this project took roughly 30 hours to complete including the VGA trouble)
