@@ -16,6 +16,7 @@ The only results I had were the Winning and losing screen the player gets after 
 * [click here](https://www.youtube.com/shorts/oOQ43PqzJxE) This video shows 4 losing situations. The first being at Hex6, second at Hex2, third at Hex5, and finally Hex0.
 * [click here](https://www.youtube.com/shorts/fKc9mp5G39A) This video shows the reset capability working using SW[17]. 
 ## Citations:
-I only really copied 2 things first being how to set up a FSM from Dr. Jamieson himself in the the canva page and I used chat GPT to help me understand how to correctly build a clock. Everything else was all me. 
+* FSM setup - Dr. Jamieson (I copied from the FSM in Verilog pencast)
+* Clock Algorithms in both the state selector and case block - ChatGPT 
 ## Summary:
 In conclusion I built a Seven Segment Display Obstacle course that uses a FSM to iterate between each state.(I would say this project took roughly 30 hours to complete including the VGA trouble)
